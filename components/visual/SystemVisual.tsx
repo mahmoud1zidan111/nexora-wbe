@@ -6,8 +6,7 @@ import { Bloom, EffectComposer } from "@react-three/postprocessing";
 import { useMemo, useRef } from "react";
 import * as THREE from "three";
 
-const MODEL_URL =
-  "https://cdn.tinyglb.com/models/651ce757c3294dcd9a7505f1b350caee.glb";
+const MODEL_URL = "/models/textured.glb";
 
 function Model() {
   const group = useRef<THREE.Group>(null);
